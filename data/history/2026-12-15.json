@@ -1,0 +1,759 @@
+{
+ "c1": {
+  "name": "ai / human / agents / systems",
+  "born": "2026-11-16",
+  "size": 137,
+  "sample": [
+   "AI Agent Governance with Formal Verification",
+   "Intelligent Feedback for Individualized Introductory Programming Exercises",
+   "LightWeave: A Unified Physics-to-Workload Infrastructure for Photonics-Empowered AI Systems at Scale"
+  ]
+ },
+ "c2": {
+  "name": "agent / model / agents / models",
+  "born": "2026-11-16",
+  "size": 400,
+  "sample": [
+   "Resource-Bounded Adaptive AI for Fraud Detection: Prevalence-Aware Retraining under Delayed Supervision",
+   "Beyond Correctness: Benchmarking and Improving API-Level Efficiency in LLM-Generated Code",
+   "SARA: Stepwise Advisory Agent with Counterfactual Repair Augmentation"
+  ]
+ },
+ "c3": {
+  "name": "forecasting / forecasts / wind / power",
+  "born": "2026-11-16",
+  "size": 15,
+  "sample": [
+   "PyroSTEF: Spatiotemporal Fusion of Multispectral Satellite Observations and Environmental Context for Wildfire Progression Forecasting",
+   "Implied Volatility Surface Forecasting Under Earnings-Driven Distribution Shift: Transfer from Ordinary Trading Days",
+   "Physics-Informed Transformer for Cross-Turbine Wind Power Forecasting: Enhancing Generalisability through Embedded Physical Constraints"
+  ]
+ },
+ "c4": {
+  "name": "refusal / direction / zo / mm",
+  "born": "2026-11-16",
+  "size": 15,
+  "sample": [
+   "DiZO: Sample-Heterogeneity-Aware Direction Reweighting for Zeroth-Order Fine-Tuning of Large Language Models",
+   "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
+   "One Model, Two Failure Modes: Near-Orthogonal Hallucination Directions in Large Vision-Language Models"
+  ]
+ },
+ "c5": {
+  "name": "uncertainty / recurrent / placement / memory",
+  "born": "2026-11-16",
+  "size": 32,
+  "sample": [
+   "Whadro: Weather-Uncertainty-Aware, Hotel-Anchored Dynamic Route Optimization for One-Day Tourist Itineraries",
+   "U-tagging: Estimating & Communicating Claim-Level Uncertainty in Language Models via Markup",
+   "Dynamic Model Placement for Edge LLM Inference: Benefits and Operating Limits"
+  ]
+ },
+ "c6": {
+  "name": "human / llms / cognitive / models",
+  "born": "2026-11-16",
+  "size": 63,
+  "sample": [
+   "CogFaith: Counterfactual Auditing of LLM Rationales for Cognitive Screening from Language",
+   "Scaling up humour understanding? Frontier LLMs increasingly reproduce professional comedians' structural sensitivity to joke variants",
+   "Intelligent Dialog Agent Modeling in Human-Centered Artificial Intelligence Applications"
+  ]
+ },
+ "c7": {
+  "name": "quantum / classical / circuits / circuit",
+  "born": "2026-11-16",
+  "size": 24,
+  "sample": [
+   "QuMUSE: Generative Pretraining from Local Measurements for Characterizing Quantum Many-Body Ground States",
+   "Quantum Memory beyond Classical Bounds for Long-Context Language Models",
+   "Agentic AI Optimization of a Verifiable $1/\\sqrt{x}$ Quantum Circuit"
+  ]
+ },
+ "c8": {
+  "name": "agent / opus / agents / requests",
+  "born": "2026-11-16",
+  "size": 42,
+  "sample": [
+   "BubbleTune: Moving Agent Experience into Weights with Spare Serving Capacity",
+   "Swarms as Hot Molecules: A Thermodynamics of Agentic Communication",
+   "Second Opinion or Confidence Score? A Budget-Matched Test of Multi-Vendor LLM Panels for Auditing Medical Benchmark Labels"
+  ]
+ },
+ "c9": {
+  "name": "energy / power / objective / pareto",
+  "born": "2026-11-16",
+  "size": 21,
+  "sample": [
+   "CLEER-Text: An Empirical Framework for Estimating Closed-Model Inference Energy from Pruned Proxies",
+   "GPU-Accelerated Differentiable Wake Modeling and Reinforcement Learning-Guided Multi-Objective Layout Optimization for Floating Offshore Wind Farms",
+   "ConServe: Decoupled Prefill-Decode Power Management as Load-Adaptive Orchestrator for High Throughput LLM Serving"
+  ]
+ },
+ "c10": {
+  "name": "eeg / sleep / subject / gallery",
+  "born": "2026-11-16",
+  "size": 19,
+  "sample": [
+   "The Bonn EEG dataset was never designed for epilepsy diagnosis",
+   "Class-Aware Fuzzy Prototype-Based EEG Workload Classification with Cross-Subject and Cross-Session Generalization",
+   "How much EEG is in an EEG foundation model? A first-principles measure of what pretraining learns"
+  ]
+ },
+ "c11": {
+  "name": "values / database / ood / inertia",
+  "born": "2026-11-16",
+  "size": 8,
+  "sample": [
+   "Parallelised Inference in the Event Calculus",
+   "ExactLLM: Exhaustively Evaluated Language-Model Games for Benchmarking Shapley Value and Interaction Estimators",
+   "Do LLMs Notice Implausible Tabular Values During Prediction?"
+  ]
+ },
+ "c12": {
+  "name": "experts / expert / moe / mixture experts",
+  "born": "2026-11-16",
+  "size": 45,
+  "sample": [
+   "Glial-MoE: Learnable expert maintenance for continual mixture-of-experts",
+   "LORE: Learning to Omit Redundant Experts",
+   "Closed-Gate Activations Carry One Bit: Binary-Gated Static Biases, Downstream Cascades, and Zero-Cost Sparsity Compensation in Gated MLPs"
+  ]
+ },
+ "c13": {
+  "name": "video / visual / videos / generation",
+  "born": "2026-11-16",
+  "size": 156,
+  "sample": [
+   "SVI-Bench: Evaluating Human-Perceived Interaction Trajectories in Streaming Video Systems",
+   "Look Then Write: How Attention Heads Turn Temporal Evidence into Decisions in Vision-Language Models",
+   "Can Video Generation Models Really Learn to Reason?"
+  ]
+ },
+ "c14": {
+  "name": "spatial / reasoning / spatial reasoning / geographic",
+  "born": "2026-11-16",
+  "size": 33,
+  "sample": [
+   "Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration",
+   "ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping",
+   "CogSpace: Unleashing Spatial Intelligence in MLLMs via Decoupled Cognitive Agent"
+  ]
+ },
+ "c15": {
+  "name": "causal / counterfactual / attention / world",
+  "born": "2026-11-16",
+  "size": 30,
+  "sample": [
+   "COHPB: Blocking Hallucination Propagation via Counterfactual-Guided Attention Interventions in Multimodal Large Language Models",
+   "Quantitative causal inference in terms of information flow through significance test",
+   "Causal Bayesian Optimization with Mechanism-Adaptive Kernel Ensembles"
+  ]
+ },
+ "c16": {
+  "name": "home / memory / smart / smart home",
+  "born": "2026-11-16",
+  "size": 5,
+  "sample": [
+   "How Should a Home Robot Update Its Memories When Human Routines Change?",
+   "HoMe: Toward Practical Harness Optimization of Memory Systems for AI Assistants",
+   "Talking to Your Home's Data: Label-Free Question Answering over Ambient Sensor Data with HomeAsk"
+  ]
+ },
+ "c17": {
+  "name": "proof / lean / proofs / checked",
+  "born": "2026-11-16",
+  "size": 19,
+  "sample": [
+   "Four-Boundary Assurance for Authorization Compilation Across Data Platforms",
+   "Observation-Rooted Digital Twins: A Formal Theory of Privacy and Decoupling",
+   "Hide It All, Prove It Anyway: OPAL, a Function-Hiding, Anytime-Valid Zero-Knowledge Proof of Model Ownership"
+  ]
+ },
+ "c18": {
+  "name": "action / robot / policy / world",
+  "born": "2026-11-17",
+  "size": 212,
+  "sample": [
+   "Towards Physical Self-Augmentation in Agentic Robots: Artifact Creation for Everyday Interaction",
+   "Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies",
+   "EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity"
+  ]
+ },
+ "c19": {
+  "name": "speculative / kv / draft / decoding",
+  "born": "2026-11-17",
+  "size": 69,
+  "sample": [
+   "Light the Corners: Slot-Memories Control Information Highways over Loops",
+   "Collaborative Token Reduction with Reconstruction Distillation for Vision Transformer",
+   "CKKStream: Memory-Efficient Fully Homomorphic LLM Inference via Quantized Plaintext Streaming"
+  ]
+ },
+ "c20": {
+  "name": "search / retrieval / query / queries",
+  "born": "2026-11-17",
+  "size": 21,
+  "sample": [
+   "Allocate, Don't Just Rank: Reducing Redundancy in Test-Time Search for Scientific Discovery",
+   "Safety Verification of Additive Tree Ensemble Policies via Symbolic Search",
+   "Marlin: Adaptive Sampling for Systems Optimization"
+  ]
+ },
+ "c21": {
+  "name": "redesign / mos / auditing / techniques",
+  "born": "2026-11-17",
+  "size": 2,
+  "sample": [
+   "Designing Deceptive Model Organisms that Successfully Evade Auditing",
+   "Data-Driven Heuristic-Guided Business Process Redesign"
+  ]
+ },
+ "c22": {
+  "name": "reward / policy / rl / learning",
+  "born": "2026-11-17",
+  "size": 205,
+  "sample": [
+   "Navigating the Tropics with a Certificate: Sustainable-Rate Shields for Max-Plus Reinforcement Learning",
+   "DocRLVR: Self-Supervised Reinforcement Learning with Verifiable Rewards for Long Document Understanding",
+   "A Hyper-Metaheuristic for Vehicle Routing Problem with Drones"
+  ]
+ },
+ "c24": {
+  "name": "attribution / finite / data / finite sample",
+  "born": "2026-11-17",
+  "size": 22,
+  "sample": [
+   "Finite-Sample Limits of Clone-Invariant Game-Theoretic AI Evaluation",
+   "When Stable Explanations Disagree: Disentangling Within-Model an Cross-Model Shap Feature Ranking Stability in Tabular Classification",
+   "Inferring the Winner among Dependent Binomials"
+  ]
+ },
+ "c25": {
+  "name": "safety / agent / safe / medical",
+  "born": "2026-11-17",
+  "size": 44,
+  "sample": [
+   "Safe Crowd Redistribution Decisions from IoT People Counts with Integrity Monitoring and Guarded LLM Agents",
+   "Trust-Region Residual Alignment: Dynamic Meta-Alignment for Embodied Agents",
+   "Aspirational Safety: Appraising OpenAI's Safety Case for Frontier AI Training"
+  ]
+ },
+ "c26": {
+  "name": "constraint / solver / solvers / constraints",
+  "born": "2026-11-17",
+  "size": 15,
+  "sample": [
+   "Assemble from Motifs: Efficient Training-Free MILP Instance Generation via Agentic Refinement",
+   "Parallel Constraint Solvers in Practice: Non-Linear Scaling and Prediction Barriers",
+   "UniCon: Unified Constraint Set Learning for Parametric CAD Assembly"
+  ]
+ },
+ "c27": {
+  "name": "resolution / high resolution / event / super resolution",
+  "born": "2026-11-17",
+  "size": 20,
+  "sample": [
+   "Learning Generalist CT Representations through Heterogeneous Multi-Model Distillation",
+   "StreamST: Real-Time Streaming Space-Time Video Super-Resolution with Diffusion Models",
+   "FlyRouter: Measured Fly Motion Circuits as Routing Priors for Video Object Detection"
+  ]
+ },
+ "c28": {
+  "name": "conversational / e4b / textit / conversation",
+  "born": "2026-11-17",
+  "size": 5,
+  "sample": [
+   "UbiHearo: Bringing Scenario-Aware Sound Guidance to DHH Users with Mobile Agents",
+   "ImpliCue: A Benchmark for Implicit Personal Attribute Inference from Conversational Cues",
+   "Plato: A Conversational Multimodal Chatbot for Real-World Meal Logging and Nutrition Analysis"
+  ]
+ },
+ "c29": {
+  "name": "depression / industrial / uplift / social media",
+  "born": "2026-11-17",
+  "size": 15,
+  "sample": [
+   "CUPA: Direct Uplift Learning with LLM Counterfactual Profiles for Advertiser Rebate Allocation",
+   "Current Data and Evaluation Practice Fail to Show Whether Content-Based Detection of LLM-Era Bots Works",
+   "STREAM: Sentiment-Enhanced Dynamic Policy Optimization for Multimodal Early Depression Detection in Social Media Streams"
+  ]
+ },
+ "c30": {
+  "name": "3d / view / views / geometry",
+  "born": "2026-11-17",
+  "size": 68,
+  "sample": [
+   "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+   "ARM-RSPA: Augmented Reality Meeting with Real-Time Summarization and Playback Assistant",
+   "Parallax: Monocular Depth Estimation with Decoder-Conditioned Scale-Space Detail Attention"
+  ]
+ },
+ "c31": {
+  "name": "schema / provider / tool / mcp",
+  "born": "2026-11-17",
+  "size": 7,
+  "sample": [
+   "EvidenceTree: An Auditable Confirmation Harness for Adaptive Scientific Agents",
+   "When Negative Triples Aren't Completely False: A Schema Injection Approach for Link Prediction",
+   "Tool-Prune: Calibrated Schema Pruning, Sub-Millisecond Offline Quantized Retrieval, and Confidence-Gated Tool Routing for AI Agents"
+  ]
+ },
+ "c32": {
+  "name": "research / scientific / ai / knowledge",
+  "born": "2026-11-17",
+  "size": 38,
+  "sample": [
+   "Keep Defeating Defaults? An Update to a Worrying Analysis of Reproducibility and Progress in Recommender Systems",
+   "ChemVerse: Benchmarking Scientific Discovery within Random Worlds",
+   "The Epistemological Ladder: descent for scale, ascent for understanding in AI-enabled biomedical research"
+  ]
+ },
+ "c33": {
+  "name": "2026 / formal / competition / journals",
+  "born": "2026-11-17",
+  "size": 4,
+  "sample": [
+   "The 7th International Verification of Neural Networks Competition (VNN-COMP 2026): Summary and Results",
+   "Detection of AI-generated text in titles and abstracts of fifteen rheumatology journals (2021-2026)",
+   "What Transfers to an Unseen Benchmark? Lessons in Predicting AI Correctness at PAIEC 2026"
+  ]
+ },
+ "c34": {
+  "name": "experiences / experience / personality / bad",
+  "born": "2026-11-17",
+  "size": 4,
+  "sample": [
+   "D'BEAST: Logged Bad Experiences as Explanation for Autonomous Driving Agents",
+   "EmbodiEvo: Continual Experience Evolution for Self-Improving Embodied Agents",
+   "AgentCR: Self-Improving Agentic Recommendation by Evolving Decision Competence"
+  ]
+ },
+ "c35": {
+  "name": "pp / zero / errors / model",
+  "born": "2026-11-17",
+  "size": 13,
+  "sample": [
+   "SpireNet: Search-Free Reinforcement Learning across Six Characters in Slay the Spire 2",
+   "Same-Meaning Marker Redraws and Image Transformations in Mammography Classifiers: An Exploratory Paired Audit on CBIS-DDSM",
+   "Online Habit Compilation with Sublinear Epistemic Wakeups under Non-Stationary Dynamics"
+  ]
+ },
+ "c36": {
+  "name": "series / time series / anomaly / foundation",
+  "born": "2026-11-17",
+  "size": 67,
+  "sample": [
+   "SceneVAU-Bench: Benchmarking Scene-Specific Video Anomaly Understanding",
+   "ChiVI: Plug-and-Play Chirality Injection via Signed-Volume Features for Molecular Foundation Models",
+   "Predictive Sparse Autoencoders: A JEPA Objective for Mechanistic Interpretability of Time-Series Foundation Models"
+  ]
+ },
+ "c37": {
+  "name": "tutor / researcher / students / genai",
+  "born": "2026-11-17",
+  "size": 3,
+  "sample": [
+   "Share your Screen and Talk to Gemini: How Young Learners Interact with Multimodal GenAI While Solving Scratch Tasks",
+   "Papersmith: Agent Tutors and Workspace Orchestration for Researcher-Led Scientific Paper Production",
+   "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement"
+  ]
+ },
+ "c38": {
+  "name": "forecast / precipitation / nowcasting / precipitation nowcasting",
+  "born": "2026-11-17",
+  "size": 7,
+  "sample": [
+   "DistillCast: On-Policy Preference Optimization via Self-Distillation for Precipitation Nowcasting",
+   "NIMBUS: Benchmarking Data and Model Design for Long-Horizon Nowcasting",
+   "An Audit Framework for Forecast Influence, Latent Localization, and Channel Coupling in Multivariate Forecasting"
+  ]
+ },
+ "c39": {
+  "name": "cyber / physical / cyber physical / security",
+  "born": "2026-11-17",
+  "size": 20,
+  "sample": [
+   "Graph-Coupled Cyber-Operations Planning: A Colored Petri-Net Planner over a Property-Graph Operational Memory",
+   "Data-Driven Diagnosis Model Learning through Discretization and Dependency Extraction",
+   "P$^3$GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs"
+  ]
+ },
+ "c40": {
+  "name": "neural / networks / network / learning",
+  "born": "2026-11-17",
+  "size": 186,
+  "sample": [
+   "LAP: Learning-Augmented Partitioning for Accelerating Global Optimization of Nonconvex QCQPs",
+   "Dual-Query Graph Memory Learning (Technical Report)",
+   "Distributional Sobolev Training for Singular Fields"
+  ]
+ },
+ "c41": {
+  "name": "price / plan / cloud / prices",
+  "born": "2026-11-17",
+  "size": 14,
+  "sample": [
+   "Would Firms Adopt LLM Pricing Agents? Algorithm-Choice Equilibria, Punishment Tests and Finite-Horizon Play",
+   "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution",
+   "Plan commitment: Replanning versus plan repair"
+  ]
+ },
+ "c42": {
+  "name": "federated / client / federated learning / clients",
+  "born": "2026-11-17",
+  "size": 21,
+  "sample": [
+   "Federated Learning with Locally Learned Spiking Neural Networks",
+   "Enhancing Multimodal Emotion Recognition with Swin Transformers and Dynamic Weighted Gating for Federated Learning on Edge Devices",
+   "When does federated intrusion detection help? Personalisation and robust aggregation under cross-testbed heterogeneity"
+  ]
+ },
+ "c43": {
+  "name": "diffusion / decoding / diffusion language / denoising",
+  "born": "2026-11-17",
+  "size": 40,
+  "sample": [
+   "CaL-VCD: Candidate-Aware Localized Visual Contrastive Decoding for Hallucination Mitigation",
+   "UnWSP: Discovering Concept Unlearning Interventions through Weight-Space Programming",
+   "HydraLTV: Heterogeneous Behavior-Conditioned Diffusion for Lifetime Value Prediction in Ride-Hailing Platforms"
+  ]
+ },
+ "c44": {
+  "name": "speech / acoustic / audio / speaker",
+  "born": "2026-11-17",
+  "size": 34,
+  "sample": [
+   "Each Base Learner Should Have Unique Features: Interpretable Stacked Generalization in Audio-based Developmental Health Screening",
+   "Recovering Intention from Distorted Speech in Patients Using EEG",
+   "Enhancing Zero-Shot Intention Decoding by Focusing on the Speech Planning Phase"
+  ]
+ },
+ "c45": {
+  "name": "textbf / gui / visual / memory",
+  "born": "2026-11-17",
+  "size": 20,
+  "sample": [
+   "Learning Latent Skills for Hierarchical World Models",
+   "CliGen: Layer-Contrastive Intervention for Grammar-Constrained Generation of Large Language Models",
+   "Beyond News Sentiment: Decoupling Fact, Belief, and Price for Uncertainty-Aware LLM Trading"
+  ]
+ },
+ "c46": {
+  "name": "rtl / prompt / design / designs",
+  "born": "2026-11-19",
+  "size": 32,
+  "sample": [
+   "Automating Combinatorial Optimization Knowledge Transfer with LLMs",
+   "SILICONBENCH-V1.0: Benchmarking Agents on Full-Stack Front-to-Back Silicon Engineering",
+   "No Compromise: Performance and Verification in a Certified C Compiler through Typed SSA Refinement"
+  ]
+ },
+ "c47": {
+  "name": "stress / figures / figure / diffraction",
+  "born": "2026-11-19",
+  "size": 13,
+  "sample": [
+   "SciFig2Data: A Workflow for Recovering Structured Data from Scientific Figures",
+   "Pixel2Primitives: Geometry-Aware Reconstruction of Editable Scientific Figures",
+   "Universal crystal structure determination from powder diffraction via deep learning and a closed-loop agentic framework"
+  ]
+ },
+ "c48": {
+  "name": "clinical / patient / counseling / medical",
+  "born": "2026-11-19",
+  "size": 29,
+  "sample": [
+   "Validation of Moremi Asabia Agent on the Ethio-CXR Dataset: A Radiologist-Reviewed Diagnostic Accuracy Study",
+   "When Can Patient Models Support Virtual Control Arms? A World Model and a Clinical Language Model on 72 Oncology Trials",
+   "Probing clinical decisions of large language models with adaptive triplet comparisons"
+  ]
+ },
+ "c49": {
+  "name": "object / detection / objects / image",
+  "born": "2026-11-19",
+  "size": 28,
+  "sample": [
+   "Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures",
+   "FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting",
+   "Diagnosing and Mitigating Context-Induced Failures in Personal Object Recognition with Vision-Language Models"
+  ]
+ },
+ "c50": {
+  "name": "quantization / bit / precision / accuracy",
+  "born": "2026-11-19",
+  "size": 41,
+  "sample": [
+   "SHARP: Sparse Hardware for Accurate Recurrent Processing",
+   "Accurate Rounding Needn't Be Slow: FastRound for Post-Training Quantization of Vision Transformers",
+   "Round the Sink, Not the Basis: Learned Sink Rounding for Low-Bit LLM Quantization"
+  ]
+ },
+ "c51": {
+  "name": "ct / scans / organ / segmentation",
+  "born": "2026-11-19",
+  "size": 7,
+  "sample": [
+   "Agreement of chest CT report metrics with radiologist-adjudicated errors",
+   "MaTwin: A Digital Twin with Physics-Structured Discrepancy Learning and Mat\u00e9rn SPDE Uncertainty for Truncated CT Perfusion in Ischemic Stroke",
+   "LesionParse: Learning 3D Lesion Segmentation from Masks and Routine Radiology Reports through Visual Understanding"
+  ]
+ },
+ "c52": {
+  "name": "semantic / imagery / snr / operators",
+  "born": "2026-11-19",
+  "size": 16,
+  "sample": [
+   "From Stable Semantics to Fine-grained Signals: Hierarchical Semantic Residual Learning for Scalable, Robust and Predictable Recommendation",
+   "SAHM: Semantic Arabic Hybrid Model for Optimized Query Expansion",
+   "Semantic Representations Across Imagery Conditions in EEG Decoding"
+  ]
+ },
+ "c53": {
+  "name": "circuit / music / circuit discovery / circuits",
+  "born": "2026-11-19",
+  "size": 12,
+  "sample": [
+   "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+   "Small Language Models for Verified OpenQASM State Preparation",
+   "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set"
+  ]
+ },
+ "c54": {
+  "name": "color / aesthetic / enhancement / degradations",
+  "born": "2026-11-19",
+  "size": 3,
+  "sample": [
+   "ReTouchGS: Ultralight Render-free Aesthetic Color Enhancement and Transfer for 3D Gaussian Splatting",
+   "AesDistill: Distilling Generative Aesthetics for Image Color Enhancement",
+   "RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration"
+  ]
+ },
+ "c55": {
+  "name": "motion / body / geometry / hand",
+  "born": "2026-11-19",
+  "size": 34,
+  "sample": [
+   "Ultralytics Tracker: Online Multi-Object Tracking with Detector-Native Appearance and Motion Uncertainty",
+   "DeFormer: Deformation Transformers with Contact-Aware Local Corrections for Full-Vehicle Crash Simulation",
+   "GeoReact: Learning and Evaluating Geometry-Conditioned Physical Video Continuation"
+  ]
+ },
+ "c56": {
+  "name": "optimal / mathcal / population / data",
+  "born": "2026-11-20",
+  "size": 32,
+  "sample": [
+   "The Round Complexity of Exact Sampling with Interval Weights",
+   "When Does Data Mixing Superscale?",
+   "From Bounded Priors to First-Hitting-Time SDEs: Aligning Survival Foundation Models to Real-World Cohorts"
+  ]
+ },
+ "c57": {
+  "name": "query / restoration / relation / graph",
+  "born": "2026-11-20",
+  "size": 15,
+  "sample": [
+   "How Far Should a VLM Rely on the Query? Calibrating the Reliability of Query Relevance for Visual Token Pruning",
+   "SSGraph: Learning Visually Grounded Scene Graphs for Surgical Understanding",
+   "BioScout: Agentic Evidence Navigation for Biomedical Knowledge Graph Link Prediction"
+  ]
+ },
+ "c58": {
+  "name": "reviews / review / os / fpga",
+  "born": "2026-11-20",
+  "size": 8,
+  "sample": [
+   "When Objectives and Evaluators Disagree: Evaluating Transfer for Post-hoc Demographic Framing Mitigation",
+   "EpiParamAgent: Automating Systematic Reviews of Epidemiological Parameters",
+   "Scaling Fleet-Wide Network Configuration Review with a Deployed Multi-Agent LLM Rule-Authoring System"
+  ]
+ },
+ "c59": {
+  "name": "echo / opinions / opinion / beliefs",
+  "born": "2026-11-20",
+  "size": 1,
+  "sample": [
+   "Coherent belief and opinion propagation produces more echo chambers: corrected version"
+  ]
+ },
+ "c60": {
+  "name": "posterior / lineage / empirical / claims",
+  "born": "2026-11-20",
+  "size": 8,
+  "sample": [
+   "Denoising Diffusion with Progressive Posterior Sampling",
+   "Generalized Dirichlet Flow Matching. A Generative Model for Discrete Data Applied to Biology and Chemistry",
+   "HydraFlow: A Controlled Comparison of Guidance Mechanisms for 5'UTR Design"
+  ]
+ },
+ "c61": {
+  "name": "splice / sam / transparent / light",
+  "born": "2026-11-20",
+  "size": 7,
+  "sample": [
+   "Multiple Criteria Decision Making Under XORness",
+   "Splice-Core: Low-Order-Bit-Splicing GEMM for Highly Energy-Efficient AI Inference Accelerators",
+   "SailSearch: Agent-Assisted Discovery in Combinatorial Optimization"
+  ]
+ },
+ "c62": {
+  "name": "mapf / lazy / pc / constraint",
+  "born": "2026-11-24",
+  "size": 11,
+  "sample": [
+   "Symmetry Reasoning for Lazy Conflict-Based Search in Multi-Agent Path Finding",
+   "A Scalable Configuration-Search Framework for Multi-Agent Path Finding with Precedence Constraints",
+   "Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding"
+  ]
+ },
+ "c63": {
+  "name": "behaviours / hidden / declared / prohibited",
+  "born": "2026-11-24",
+  "size": 3,
+  "sample": [
+   "Uncovering Hidden Behaviours in Language Models via Limited-Parameter Finetuning",
+   "Verifying Declared AI Workloads from GPU Supply Current",
+   "DoppelVet: Comparative Safety Verification for Self-Evolving Agents"
+  ]
+ },
+ "c64": {
+  "name": "protein / hyperbolic / chemical / esg",
+  "born": "2026-11-24",
+  "size": 17,
+  "sample": [
+   "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+   "Depicting Proteins in Cells: Sequence-Conditioned Generation of Subcellular Localization Images",
+   "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification"
+  ]
+ },
+ "c65": {
+  "name": "executor / sender / guard / hindi",
+  "born": "2026-11-24",
+  "size": 5,
+  "sample": [
+   "Who Sent It or How It Moved? Sender Shortcuts in Cryptocurrency Anti-Money-Laundering Benchmarks, Audited on Elliptic2 and Elliptic++",
+   "SHARK: A Sequential Head for Agentic Roadmaps over Evolving ToolKits",
+   "RSIGames-PlayBench: Versioned Real-Time Game Evaluation Data, Score Recalculation, and Evidence Boundaries"
+  ]
+ },
+ "c66": {
+  "name": "concept / brain / colour / assembly",
+  "born": "2026-11-25",
+  "size": 17,
+  "sample": [
+   "Nemotron-Labs-VisualCreation: Pixel as Code for Agentic Visual Creation",
+   "The Boundary Already Lies in Concepts: Concept-Matrix Learning for On-the-Fly Category Discovery",
+   "Spatially and Temporally Varying Biomechanical Priors for Longitudinal Registration of the Developing Brain"
+  ]
+ },
+ "c67": {
+  "name": "marketing / thought / beta / statement",
+  "born": "2026-11-25",
+  "size": 4,
+  "sample": [
+   "Marketing-Bench: Evaluating Frontier Models and Agents on Real-World Marketing Capabilities",
+   "Monitorable-by-design architectures for a post-Astra world: a compartmentalization-based approach",
+   "Safe Autoformalization: Sufficiency and Necessity with Entailment Graphs"
+  ]
+ },
+ "c68": {
+  "name": "buyer / payment / approval / gemma",
+  "born": "2026-11-25",
+  "size": 3,
+  "sample": [
+   "\"I Do Intend to Deliver\": Will LLMs Run a Marketplace Advance-Fee Scam?",
+   "When the Price Matches but the Order Changes: How Purchase Agents Use Buyer Approval",
+   "Personal Agent Market with Verification"
+  ]
+ },
+ "c69": {
+  "name": "cad / clustering / waterfall / vessel",
+  "born": "2026-11-26",
+  "size": 13,
+  "sample": [
+   "VISTA-CAD: Vision-Informed Structured Text-to-Parametric CAD with Deterministic Verification",
+   "CADeau: Multimodal Generation of CAD Models from Text and Images",
+   "Clustering Analysis for Error Detection in Named Entity Recognition Datasets"
+  ]
+ },
+ "c70": {
+  "name": "pointwise / bangla / layers / fem",
+  "born": "2026-12-03",
+  "size": 11,
+  "sample": [
+   "Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation",
+   "Beyond Pointwise: Learning Global Ranking Preferences for Efficient LLM Reranking",
+   "FuseCorrect: Beyond Pointwise Recovery for Layer-Pruned LLMs via Causal Token-Graph Unrolling"
+  ]
+ },
+ "c71": {
+  "name": "cross / cross domain / robust / domain",
+  "born": "2026-12-04",
+  "size": 9,
+  "sample": [
+   "EWC-IA3: Adapter Geometry Determines Forgetting in Continual Parameter-Efficient Fine-Tuning",
+   "CURE: Coupled User-Grouped Reinforcement Learning for Cross-Domain Recommendation with Non-Overlapping Users",
+   "Hyenas: Scalable Repository-Wide Vulnerability Discovery with Coordinated Agents"
+  ]
+ },
+ "c72": {
+  "name": "pytorch / parties / trees / reality",
+  "born": "2026-12-04",
+  "size": 4,
+  "sample": [
+   "Tokenized Avatar Composition in a USD-ECS Runtime for Mixed Reality",
+   "Using Decision Trees and Neural Networks to assess risk factors towards mediation of IP-related disputes",
+   "Insertable Tensor Representations for Trees in PyTorch"
+  ]
+ },
+ "c73": {
+  "name": "bloom / smoothing / core / ahead",
+  "born": "2026-12-08",
+  "size": 9,
+  "sample": [
+   "Preferential dynamic modeling with forward-backward smoothing",
+   "PERA: Polarity-Aware Example Retrieval-Augmented Framework for Peer Review Rebuttal Generation",
+   "Mixed Canonical League Play for Skat: A Network-Agnostic Policy Framework with a Search Player as Teacher, Examiner, and Benchmark"
+  ]
+ },
+ "c74": {
+  "name": "gaze / cp / english / cooling",
+  "born": "2026-12-10",
+  "size": 10,
+  "sample": [
+   "Stress-Testing Plato's Key Across Training Corpora",
+   "Learning to Sculpt with Programmable Nematic Membranes",
+   "Measuring Visitor Attention through Kiosk Interaction Logs"
+  ]
+ },
+ "c75": {
+  "name": "koopman / risk / hesitant / fuzzy",
+  "born": "2026-12-11",
+  "size": 11,
+  "sample": [
+   "Closed-Upper-Half-Plane Mode Stability for the Linearized Einstein--Maxwell Equations on Subextremal Kerr--Newman Black Holes",
+   "The Factorization Was the Circuit: Chinese Remainder Theorem in Transformers",
+   "Verified Automation of Input/Output Logics with Constraints and Norm Preferences"
+  ]
+ },
+ "c76": {
+  "name": "mathcal / age / premises / goal",
+  "born": "2026-12-12",
+  "size": 6,
+  "sample": [
+   "Growing Old in Latent Space: Auditing Condition-Specific Reliance on Age in Emergency Triage with VAE-LLM Counterfactuals",
+   "A General Framework for Premise-Centric Evaluation of Argument Strength",
+   "SHD-MEIS: When to Limit and When to Debunk an Online Rumor"
+  ]
+ },
+ "c77": {
+  "name": "matryoshka / ood / numeric / tail",
+  "born": "2026-12-15",
+  "size": 4,
+  "sample": [
+   "Matryoshka Transcoders and Hierarchy Misalignment: When SAE Absorption Protection Does Not Transfer",
+   "A hybrid approach for expressive numeric and temporal planning with control parameters",
+   "One Concept, Three Vectors: How the Contrast Format Shapes Activation Steering"
+  ]
+ }
+}
