@@ -2,11 +2,11 @@
  "c1": {
   "name": "ai / human / agents / ai agents",
   "born": "2026-11-16",
-  "size": 150,
+  "size": 152,
   "sample": [
-   "ConstructionBench: How Does Collaborative Visual Construction Scale?",
-   "Predict, Reconcile, Direct: Three Skills for Digital-Twin Enabled Agentic 6G Base Stations",
-   "Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations"
+   "Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations",
+   "Towards a Mechanistic Understanding of Delusional Belief Formation during Interactions with AI Chatbots: An Experimental Study",
+   "Sentience Engineering: How to Stop Worrying About AI Consciousness"
   ]
  },
  "c2": {
@@ -14,9 +14,9 @@
   "born": "2026-11-16",
   "size": 400,
   "sample": [
-   "Evaluation of Multilingual Competence in Multi-Turn Instruction Following for Low-Resource Languages",
-   "StructReveal-Bench: Evaluating Evidence-Aware Claim Adjudication with Selective Visualization in Data Agents",
-   "FORGE: Towards Adaptive Symbolic Learning for Multimodal Neuro-Symbolic System with Hierarchical Action"
+   "Lossless Is Not a Benchmark Score: An Occurrence Contract and Storage Audit for Agent Memory",
+   "BoRSI: Brain-Oriented Recursive Self-Improvement for Agents",
+   "When Vision Needs a Second Look: Tool-Augmented Iterative Perception for Earth Observation"
   ]
  },
  "c3": {
@@ -30,13 +30,13 @@
   ]
  },
  "c4": {
-  "name": "refusal / direction / zo / mm",
+  "name": "refusal / direction / zo / harmful",
   "born": "2026-11-16",
-  "size": 16,
+  "size": 17,
   "sample": [
-   "Covert Attenuation and Trainable Persistence of Antagonistic Behavior in LLMs",
    "One Model, Two Failure Modes: Near-Orthogonal Hallucination Directions in Large Vision-Language Models",
-   "From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation"
+   "From Squeezing to Grounding: Visual Guided DPO for Multimodal Hallucination Mitigation",
+   "Agnosia: Removing Harmful Visual Concepts from VLMs without Fine-tuning"
   ]
  },
  "c5": {
@@ -52,11 +52,11 @@
  "c6": {
   "name": "human / llms / llm / models",
   "born": "2026-11-16",
-  "size": 74,
+  "size": 76,
   "sample": [
-   "Validate, Diagnose, Distill: Meaning-First Evaluation of LLM Text Simplification for Accessible Psychosocial Counselling",
-   "The Metacognitive Anatomy of Multi-Turn Failures in LLMs",
-   "Interpretability (Propositional and Mechanistic) Needs Behavior"
+   "Interpretability (Propositional and Mechanistic) Needs Behavior",
+   "The Case for Machine Cognition",
+   "Digital personas, human biases: Measuring math-related gender biases and anxiety in LLMs"
   ]
  },
  "c7": {
@@ -110,7 +110,7 @@
   ]
  },
  "c12": {
-  "name": "experts / expert / moe / mixture experts",
+  "name": "experts / expert / moe / mixture",
   "born": "2026-11-16",
   "size": 49,
   "sample": [
@@ -122,21 +122,21 @@
  "c13": {
   "name": "video / visual / videos / generation",
   "born": "2026-11-16",
-  "size": 164,
+  "size": 166,
   "sample": [
-   "SECI: Benchmarking Social Event Fidelity in Brain-Conditioned Video Understanding and Reconstruction",
-   "Just-in-Time Worlds: An Agentic World Model That Grows Where You Go",
-   "GLOBALVQA: Benchmarking Global Visual and Textual Perception in Vision-Language Models"
+   "GLOBALVQA: Benchmarking Global Visual and Textual Perception in Vision-Language Models",
+   "ReSight: Agentic Tracking for Referring Video Object Segmentation",
+   "IDEdit: IDentity-Preserving Post-Training for Faithful Video Editing"
   ]
  },
  "c14": {
-  "name": "spatial / reasoning / spatial reasoning / tissue",
+  "name": "spatial / reasoning / spatial reasoning / geographic",
   "born": "2026-11-16",
-  "size": 36,
+  "size": 37,
   "sample": [
-   "Evaluating MLLM Self-Awareness via Sensorimotor Agency Matching",
    "ReDAT: Reasoning-Enriched Description-Anchored Transfer for Open-Vocabulary Remote Sensing Scene Segmentation",
-   "MinuNet: Efficiency-driven design for volumetric medical image segmentation"
+   "MinuNet: Efficiency-driven design for volumetric medical image segmentation",
+   "MASTR: Multi-Relational Adaptive Spatial-Temporal Graph Reasoning for 3D Human Pose Estimation"
   ]
  },
  "c15": {
@@ -150,7 +150,7 @@
   ]
  },
  "c16": {
-  "name": "home / memory / smart / smart home",
+  "name": "home / smart / memory / memories",
   "born": "2026-11-16",
   "size": 5,
   "sample": [
@@ -172,11 +172,11 @@
  "c18": {
   "name": "action / robot / world / policy",
   "born": "2026-11-17",
-  "size": 229,
+  "size": 230,
   "sample": [
-   "I-HWM: Identifiable Phase Space for Hamiltonian World Models",
    "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
-   "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework"
+   "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
+   "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents"
   ]
  },
  "c19": {
@@ -371,21 +371,21 @@
  "c39": {
   "name": "cyber / physical / cyber physical / security",
   "born": "2026-11-17",
-  "size": 22,
+  "size": 23,
   "sample": [
-   "P$^3$GPT: A Dynamic Penetration Path Planning Framework for Cybersecurity Assessment Driven by LLMs",
    "Akvan: An AI Worm with no Off Switch --- and No Clear Way to Find One",
-   "Silent Completion: What Language Models Do with Unstated Physical Premises"
+   "Silent Completion: What Language Models Do with Unstated Physical Premises",
+   "Multi-Agent Zero Trust Framework for Cyber Attacks Detection and Mitigation"
   ]
  },
  "c40": {
   "name": "neural / networks / network / learning",
   "born": "2026-11-17",
-  "size": 200,
+  "size": 203,
   "sample": [
-   "SOLID: Slot-Oriented Learning with Instance Denoising for Vehicle Routing Problems",
-   "GDGFE: Joint Spatial Channel Feature Enhancement for Point Clouds via Geometry Guided Cross Group Interaction",
-   "Automated Knowledge Graph Construction for Job Recommendation"
+   "Pattern Storage and Retrieval in CA3-Inspired Spiking Neural Networks at Reduced Scales",
+   "Theta: A Foundation Model of Neural Networks",
+   "Relay or Counterweight? Downstream Responses to Hidden-Unit and Attention-Head Ablation"
   ]
  },
  "c41": {
@@ -419,13 +419,13 @@
   ]
  },
  "c44": {
-  "name": "speech / acoustic / audio / speaker",
+  "name": "speech / audio / acoustic / speaker",
   "born": "2026-11-17",
-  "size": 37,
+  "size": 38,
   "sample": [
-   "Scaling Laws for Speech-Only Language Models",
    "Distance-Selective Auditory Augmentation on Wireless Hearables",
-   "Cinematic Source Separation with Dialogue-Driven Sidechain Ducking"
+   "Cinematic Source Separation with Dialogue-Driven Sidechain Ducking",
+   "Hearing Notes, Missing Melodies: Why Frontier Audio Models Need Relational Pitch Geometry"
   ]
  },
  "c45": {
@@ -439,7 +439,7 @@
   ]
  },
  "c46": {
-  "name": "rtl / design / designs / prompt",
+  "name": "rtl / design / prompt / designs",
   "born": "2026-11-19",
   "size": 34,
   "sample": [
@@ -461,11 +461,11 @@
  "c48": {
   "name": "clinical / patient / medical / counseling",
   "born": "2026-11-19",
-  "size": 38,
+  "size": 39,
   "sample": [
-   "Evidence-Bottleneck Agent for Psychiatric Diagnosis: Measuring and Restricting What Moves the Decision",
    "Agentic AI for Real-World Evidence-Driven Eligibility Optimization in Clinical Trials",
-   "RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation"
+   "RxMAS: An Evidence-Driven Multi-Agent System for Traceable Medication Recommendation",
+   "CPGLM: An Agentic Workflow for Drafting Clinical Practice Guidelines with Minimally Important Difference Context"
   ]
  },
  "c49": {
@@ -511,11 +511,11 @@
  "c53": {
   "name": "circuit / music / circuits / circuit discovery",
   "born": "2026-11-19",
-  "size": 14,
+  "size": 15,
   "sample": [
-   "CircuitPERTURB: certifying circuit claims in LLMs beyond their prompt set",
    "AnalogTriage: Repair-Routing Orchestration for Analog Circuit Generation with LLM Agents",
-   "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?"
+   "DeepPCB: Can AI Models Function as Practical PCB Co-Designers?",
+   "AMS-LayoutBench: Graded Physical Verification and Mismatch-Aware Evaluation of LLM Agents for Analog and Mixed-Signal Circuit Layout"
   ]
  },
  "c54": {
@@ -529,23 +529,23 @@
   ]
  },
  "c55": {
-  "name": "motion / body / geometry / humanoid",
+  "name": "motion / body / geometry / object",
   "born": "2026-11-19",
-  "size": 36,
+  "size": 37,
   "sample": [
-   "GeoReact: Learning and Evaluating Geometry-Conditioned Physical Video Continuation",
    "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
-   "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation"
+   "ScaleMore: Scaling Object Motion Representations for Robotic Manipulation",
+   "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke"
   ]
  },
  "c56": {
-  "name": "optimal / sample / mathcal / population",
+  "name": "optimal / width / sample / mathcal",
   "born": "2026-11-20",
-  "size": 35,
+  "size": 36,
   "sample": [
-   "The Shape of Sample Complexity in Bayesian Best-Arm Identification",
    "On the Convergence of the (1+1) Evolution Strategy with 1/5 Success Rule for Smooth Nonconvex Optimization",
-   "Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation"
+   "Closing the Horizon Gaps in Sample-Efficient Offline Reinforcement Learning with Function Approximation",
+   "Computing, or Even Approximating, Planning Width Is Hard, Really"
   ]
  },
  "c57": {
@@ -569,7 +569,7 @@
   ]
  },
  "c59": {
-  "name": "belief / echo / opinion / beliefs",
+  "name": "belief / echo / opinions / opinion",
   "born": "2026-11-20",
   "size": 2,
   "sample": [
@@ -608,7 +608,7 @@
   ]
  },
  "c63": {
-  "name": "behaviours / declared / hidden / behaviour",
+  "name": "hidden / declared / behaviour / prohibited",
   "born": "2026-11-24",
   "size": 3,
   "sample": [
@@ -638,7 +638,7 @@
   ]
  },
  "c66": {
-  "name": "concept / brain / colour / assembly",
+  "name": "concept / brain / assembly / nemotron",
   "born": "2026-11-25",
   "size": 17,
   "sample": [
@@ -668,7 +668,7 @@
   ]
  },
  "c69": {
-  "name": "cad / clustering / eppc / waterfall",
+  "name": "cad / clustering / waterfall / eppc",
   "born": "2026-11-26",
   "size": 13,
   "sample": [
@@ -698,7 +698,7 @@
   ]
  },
  "c72": {
-  "name": "pytorch / parties / reality / trees",
+  "name": "pytorch / parties / trees / reality",
   "born": "2026-12-04",
   "size": 4,
   "sample": [
@@ -708,7 +708,7 @@
   ]
  },
  "c73": {
-  "name": "bloom / smoothing / bpe / core",
+  "name": "bloom / smoothing / core / ahead",
   "born": "2026-12-08",
   "size": 9,
   "sample": [
@@ -718,7 +718,7 @@
   ]
  },
  "c74": {
-  "name": "gaze / cp / english / cooling",
+  "name": "gaze / cp / english / lidar",
   "born": "2026-12-10",
   "size": 10,
   "sample": [
@@ -728,7 +728,7 @@
   ]
  },
  "c75": {
-  "name": "koopman / fuzzy / risk / mathbb",
+  "name": "fuzzy / risk / mathbb / spin",
   "born": "2026-12-11",
   "size": 11,
   "sample": [
